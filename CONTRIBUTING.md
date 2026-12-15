@@ -1,1 +1,5 @@
 # Contribution Guidelines
+
+1. Create a feature branch
+2. Make focused commits
+3. Submit pull requests
